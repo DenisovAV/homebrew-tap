@@ -3,14 +3,14 @@ class Litetune < Formula
 
   desc "Fine-tune, convert and verify small models for on-device"
   homepage "https://github.com/DenisovAV/litetune"
-  url "https://files.pythonhosted.org/packages/1e/5a/080c9e0408e630888a270308478bde30f4cb96ea598ed73c9b04a8b96337/litetune-0.12.4.tar.gz"
-  sha256 "86c17c465c1f768e4bc443061fc93e2e37c8b0210ae4626f2bca3744b25ea7aa"
+  url "https://files.pythonhosted.org/packages/4d/88/2e24b0937251750a20c922f6e1e254ed526fc1fc29224ad08b9d29af99be/litetune-0.13.0.tar.gz"
+  sha256 "1895ce391ed2e330b83fa4531070c38747fba6ec5cb540030fb7f5dd68660279"
   license "Apache-2.0"
 
-  # `numpy==2.0.2`, pinned by the stage environments litetune provisions,
-  # publishes wheels up to cp312. Homebrew's newest python would put `convert`
-  # and `verify` out of reach on a fresh install, which is the opposite of what
-  # packaging this is for.
+  # litetune needs Python 3.12 or newer, and some of the stage environments it
+  # provisions (the LIBERO simulators, the QCS8275 compile) install up to 3.13.
+  # Homebrew's newest python would put those stages out of reach on a fresh
+  # install; 3.12 runs every one.
   depends_on "libyaml"
   depends_on "python@3.12"
 
