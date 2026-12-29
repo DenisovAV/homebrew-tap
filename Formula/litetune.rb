@@ -3,8 +3,8 @@ class Litetune < Formula
 
   desc "Fine-tune, convert and verify small models for on-device"
   homepage "https://github.com/DenisovAV/litetune"
-  url "https://files.pythonhosted.org/packages/19/14/d9ebcc40f3257f5e842d79c5e2cd3362811967b4d86c11ff8768da16b2b1/litetune-0.13.2.tar.gz"
-  sha256 "9013db52a0da741312258fa12d555a76cd91a0d5978cad0a429843d4691bcb54"
+  url "https://files.pythonhosted.org/packages/c9/77/5baae42d0ef76d530d2eefd24bce2da06fd4515bf50f2399230e40bfa020/litetune-0.13.3.tar.gz"
+  sha256 "7f9e88ea64bdfe1d445fad414df08665267cca2d4c7579c98e9903ef2e80becc"
   license "Apache-2.0"
 
   # litetune needs Python 3.12 or newer, and some of the stage environments it
